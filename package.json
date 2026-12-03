@@ -1,0 +1,15 @@
+{
+  "name": "moyuan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/selfplay.mjs",
+    "serve": "python3 serve.py 5173",
+    "bundle": "node tools/bundle.mjs",
+    "bench": "node test/bench.mjs",
+    "train": "node test/train.mjs",
+    "tune": "node test/tune.mjs",
+    "items": "node test/items.mjs",
+    "train-value": "node test/train-value.mjs"
+  }
+}

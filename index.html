@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伪经</title>
+<style>
+  /* 整个页面就是一张铺满窗口的画布：游戏、属性栏、道具栏、选角界面全都画在里面 */
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0a0d; }
+  canvas#view { display: block; width: 100vw; height: 100vh; cursor: default; }
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
